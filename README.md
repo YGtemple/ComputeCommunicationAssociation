@@ -2,6 +2,8 @@
 
 我把校园分享中用到的 AIGC 与编程内容整理成一个学习站，从概念和工具开始，逐步进入具体任务与项目实践。
 
+**[阅读讲义](https://ygtemple.github.io/ComputeCommunicationAssociation/)**
+
 ## 从这里开始
 
 | 文件或目录 | 内容 |
