@@ -1,42 +1,20 @@
-<div align="right">
+# 计算机交流协会 · 学习与分享站
 
-**[English](README.md)** · [简体中文](README.zh-CN.md)
+我把校园分享中用到的 AIGC 与编程内容整理成一个学习站，从概念和工具开始，逐步进入具体任务与项目实践。
 
-</div>
+## 从这里开始
 
-# ComputeCommunicationAssociation
+| 文件或目录 | 内容 |
+| --- | --- |
+| [index.html](index.html) | 站点首页 |
+| [lecture.html](lecture.html) | 讲义导航 |
+| [lec-ch0.html](lec-ch0.html) | 入门章节 |
+| [styles.css](styles.css) | 公共样式 |
 
-The campus computing club site — AIGC × coding tutorials, Vibe Coding guides, and club pages.
+## 使用方法
 
-<sub>HTML · static site</sub>
+直接打开 index.html，从讲义导航选择章节。也可以在仓库根目录运行 python -m http.server，通过本地服务预览所有页面。
 
----
+## 当前状态
 
-## What it holds
-
-A site for a student computing association, built around teaching:
-
-- **AIGC × coding** — how generated content and code fit together in practice
-- **Vibe Coding** — working with an AI agent as a collaborator rather than an autocomplete
-- **Club pages** — members, activities, how to join
-
-The tutorials are written for students who code a little and want to build something real, so they use concrete tasks rather than abstractions.
-
-## Layout
-
-```
-index.html      the site
-assets/         pages, styling, images
-```
-
-## Running
-
-Open `index.html`, or serve the folder:
-
-```bash
-python -m http.server
-```
-
-## License
-
-MIT
+这是静态教学与交流资料，章节页面直接保存在仓库根目录。工具界面与服务能力会变化，操作时结合当前版本核对。
